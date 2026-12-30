@@ -3,7 +3,7 @@
 [![Build](https://github.com/circe/circe-generic-extras/workflows/Continuous%20Integration/badge.svg)](https://github.com/circe/circe-generic-extras/actions)
 [![Coverage status](https://img.shields.io/codecov/c/github/circe/circe-generic-extras/master.svg)](https://codecov.io/github/circe/circe-generic-extras)
 [![Gitter](https://img.shields.io/badge/gitter-join%20chat-green.svg)](https://gitter.im/circe/circe)
-[![Maven Central](https://img.shields.io/maven-central/v/io.circe/circe-generic-extras_2.12.svg)](https://maven-badges.herokuapp.com/maven-central/io.circe/circe-generic-extras_2.12)
+[![Maven Central](https://img.shields.io/maven-central/v/io.circe/circe-generic-extras_2.12.svg)](https://central.sonatype.com/artifact/io.circe/circe-generic-extras_2.12)
 
 This library provides configurable generic derivation and other functionality extending the generic
 derivation mechanisms provided in [Circe][circe]'s circe-generic module.
